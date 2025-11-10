@@ -3,7 +3,7 @@
 ## Test Date
 11/09/2025
 
-## Linked NotebookKLM
+## Linked Notebook
 https://notebooklm.google.com/notebook/cb9058be-7870-411f-bdbd-34857e6e1da2
 
 ## Documents Tested
